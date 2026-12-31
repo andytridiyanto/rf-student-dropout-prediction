@@ -1,0 +1,367 @@
+{
+  "student": {
+    "name": "Andi Tridiyanto",
+    "nim": "221240001331"
+  },
+  "dataset": {
+    "name": "Predict Students' Dropout and Academic Success (UCI ID=697)",
+    "path": "/kaggle/input/datasets/thedevastator/higher-education-predictors-of-student-retention/dataset.csv",
+    "rows": 4424,
+    "cols_raw": 35,
+    "features_raw": 34,
+    "features_encoded": 233,
+    "nominal_cat_cols": [
+      "Marital status",
+      "Application mode",
+      "Course",
+      "Previous qualification",
+      "Nacionality",
+      "Mother's qualification",
+      "Father's qualification",
+      "Mother's occupation",
+      "Father's occupation"
+    ],
+    "numeric_cols_count": 25,
+    "explicit_nulls": 0,
+    "duplicates": 0,
+    "original_target_counts": {
+      "Graduate": 2209,
+      "Dropout": 1421,
+      "Enrolled": 794
+    },
+    "binary_target_counts": {
+      "Non-Dropout": 3003,
+      "Dropout": 1421
+    },
+    "train_size": 3539,
+    "test_size": 885,
+    "train_pos": 1137,
+    "test_pos": 284
+  },
+  "environment": {
+    "sklearn": "1.6.1",
+    "pandas": "2.3.3",
+    "numpy": "2.1.3",
+    "random_state": 42
+  },
+  "models": {
+    "decision_tree": {
+      "model": "Decision Tree (Baseline)",
+      "train_accuracy": 1.0,
+      "train_precision": 1.0,
+      "train_recall": 1.0,
+      "train_f1": 1.0,
+      "train_f1_macro": 1.0,
+      "test_accuracy": 0.8338983050847457,
+      "test_precision": 0.7420494699646644,
+      "test_recall": 0.7394366197183099,
+      "test_f1": 0.7407407407407407,
+      "test_f1_macro": 0.809273113512515,
+      "test_roc_auc": 0.8089861967143962,
+      "test_pr_auc": 0.6323143709434744,
+      "overfitting_gap_acc": 0.16610169491525428,
+      "overfitting_gap_f1": 0.2592592592592593,
+      "confusion_matrix": [
+        [
+          528,
+          73
+        ],
+        [
+          74,
+          210
+        ]
+      ],
+      "fit_time_sec": 0.06655113200002916,
+      "depth": 26,
+      "leaves": 402
+    },
+    "random_forest_default": {
+      "model": "Random Forest (Default, n=100)",
+      "train_accuracy": 1.0,
+      "train_precision": 1.0,
+      "train_recall": 1.0,
+      "train_f1": 1.0,
+      "train_f1_macro": 1.0,
+      "test_accuracy": 0.880225988700565,
+      "test_precision": 0.8938053097345132,
+      "test_recall": 0.7112676056338029,
+      "test_f1": 0.792156862745098,
+      "test_f1_macro": 0.8540149393090569,
+      "test_roc_auc": 0.9244305265871435,
+      "test_pr_auc": 0.8967609509857815,
+      "overfitting_gap_acc": 0.11977401129943499,
+      "overfitting_gap_f1": 0.207843137254902,
+      "confusion_matrix": [
+        [
+          577,
+          24
+        ],
+        [
+          82,
+          202
+        ]
+      ],
+      "fit_time_sec": 0.37504618399998435,
+      "oob_accuracy": 0.8674766883300368,
+      "oob_f1": 0.7710371819960861,
+      "oob_roc_auc": 0.9105798671145491,
+      "oob_vs_test_acc_diff": -0.012749300370528238
+    },
+    "random_forest_tuned": {
+      "model": "Random Forest (Tuned)",
+      "train_accuracy": 0.9997174343034756,
+      "train_precision": 1.0,
+      "train_recall": 0.9991204925241864,
+      "train_f1": 0.9995600527936648,
+      "train_f1_macro": 0.9996759681241998,
+      "test_accuracy": 0.880225988700565,
+      "test_precision": 0.856,
+      "test_recall": 0.7535211267605634,
+      "test_f1": 0.8014981273408239,
+      "test_f1_macro": 0.8578688047707356,
+      "test_roc_auc": 0.9279575121276744,
+      "test_pr_auc": 0.8928864453847636,
+      "overfitting_gap_acc": 0.11949144560291058,
+      "overfitting_gap_f1": 0.19806192545284085,
+      "confusion_matrix": [
+        [
+          565,
+          36
+        ],
+        [
+          70,
+          214
+        ]
+      ],
+      "fit_time_sec": 76.32340082799999,
+      "oob_accuracy": 0.8700197795987568,
+      "oob_f1": 0.7799337434926644,
+      "best_cv_f1": 0.7770850136753935,
+      "best_params": {
+        "max_depth": null,
+        "max_features": 0.3,
+        "n_estimators": 50
+      }
+    },
+    "random_forest_no_sem2_ablation": {
+      "model": "RF Tuned (Tanpa Fitur Sem. 2)",
+      "train_accuracy": 0.9994348686069511,
+      "train_precision": 1.0,
+      "train_recall": 0.9982409850483729,
+      "train_f1": 0.9991197183098591,
+      "train_f1_macro": 0.9993517859131484,
+      "test_accuracy": 0.8587570621468926,
+      "test_precision": 0.8441558441558441,
+      "test_recall": 0.6866197183098591,
+      "test_f1": 0.7572815533980582,
+      "test_f1_macro": 0.8288399798862801,
+      "test_roc_auc": 0.9022140329497786,
+      "test_pr_auc": 0.8607181474019395,
+      "overfitting_gap_acc": 0.14067780646005845,
+      "overfitting_gap_f1": 0.24183816491180088,
+      "confusion_matrix": [
+        [
+          565,
+          36
+        ],
+        [
+          89,
+          195
+        ]
+      ]
+    }
+  },
+  "oob_stability": {
+    "n_estimators": [
+      10,
+      20,
+      30,
+      50,
+      75,
+      100,
+      150,
+      200,
+      250,
+      300
+    ],
+    "oob_accuracy": [
+      0.8236790053687483,
+      0.8476970895733258,
+      0.8561740604690591,
+      0.8638033342752189,
+      0.8677592540265612,
+      0.8674766883300368,
+      0.8700197795987568,
+      0.8694546482057078,
+      0.8691720825091834,
+      0.8683243854196101
+    ],
+    "test_accuracy": [
+      0.8677966101694915,
+      0.8723163841807909,
+      0.8689265536723164,
+      0.8847457627118644,
+      0.8779661016949153,
+      0.880225988700565,
+      0.8824858757062147,
+      0.8915254237288136,
+      0.888135593220339,
+      0.8892655367231639
+    ]
+  },
+  "feature_importance": {
+    "top10_mdi": [
+      {
+        "feature": "Curricular units 2nd sem (grade)",
+        "mdi_importance": 0.10774066231998095
+      },
+      {
+        "feature": "Curricular units 2nd sem (approved)",
+        "mdi_importance": 0.10125149357553871
+      },
+      {
+        "feature": "Curricular units 1st sem (approved)",
+        "mdi_importance": 0.07764533292782774
+      },
+      {
+        "feature": "Curricular units 1st sem (grade)",
+        "mdi_importance": 0.05526816982267444
+      },
+      {
+        "feature": "Tuition fees up to date",
+        "mdi_importance": 0.04414431502455393
+      },
+      {
+        "feature": "Curricular units 2nd sem (evaluations)",
+        "mdi_importance": 0.04164223898141129
+      },
+      {
+        "feature": "Age at enrollment",
+        "mdi_importance": 0.038179951955450035
+      },
+      {
+        "feature": "Curricular units 1st sem (evaluations)",
+        "mdi_importance": 0.0327540625743176
+      },
+      {
+        "feature": "GDP",
+        "mdi_importance": 0.02311969059195842
+      },
+      {
+        "feature": "Unemployment rate",
+        "mdi_importance": 0.02244132962289876
+      }
+    ],
+    "top10_permutation": [
+      {
+        "feature": "Curricular units 2nd sem (approved)",
+        "perm_mean": 0.05283820957413707,
+        "perm_std": 0.011554847900862744
+      },
+      {
+        "feature": "Tuition fees up to date",
+        "perm_mean": 0.05282324408811771,
+        "perm_std": 0.007487175542826086
+      },
+      {
+        "feature": "Curricular units 2nd sem (grade)",
+        "perm_mean": 0.02566103019162256,
+        "perm_std": 0.010233002011169789
+      },
+      {
+        "feature": "Curricular units 1st sem (approved)",
+        "perm_mean": 0.016170769804974516,
+        "perm_std": 0.00791306383421337
+      },
+      {
+        "feature": "Debtor",
+        "perm_mean": 0.007619624963165062,
+        "perm_std": 0.0026096373733449432
+      },
+      {
+        "feature": "Mother's qualification",
+        "perm_mean": 0.007422744204036191,
+        "perm_std": 0.004785068978330241
+      },
+      {
+        "feature": "Scholarship holder",
+        "perm_mean": 0.005580359269410377,
+        "perm_std": 0.004385446168390698
+      },
+      {
+        "feature": "GDP",
+        "perm_mean": 0.005574236035680495,
+        "perm_std": 0.0038477525374901447
+      },
+      {
+        "feature": "Unemployment rate",
+        "perm_mean": 0.004842899673988839,
+        "perm_std": 0.0035066799852172697
+      },
+      {
+        "feature": "Curricular units 1st sem (grade)",
+        "perm_mean": 0.0035396513360895407,
+        "perm_std": 0.006617002299172878
+      }
+    ]
+  },
+  "grid_search": {
+    "scoring": "f1",
+    "cv_folds": 5,
+    "total_candidates": 48,
+    "total_fit_time_sec": 76.32340082799999,
+    "best_score": 0.7770850136753935,
+    "best_params": {
+      "max_depth": null,
+      "max_features": 0.3,
+      "n_estimators": 50
+    },
+    "top5_configs": [
+      {
+        "param_clf__n_estimators": 50,
+        "max_depth_lbl": "None",
+        "max_features_lbl": "0.3",
+        "mean_train_score": 0.9990093554144327,
+        "mean_test_score": 0.7770850136753935,
+        "std_test_score": 0.019667746013706466,
+        "mean_fit_time": 0.5890712738037109
+      },
+      {
+        "param_clf__n_estimators": 300,
+        "max_depth_lbl": "None",
+        "max_features_lbl": "0.3",
+        "mean_train_score": 1.0,
+        "mean_test_score": 0.7768500082620798,
+        "std_test_score": 0.013215008380258096,
+        "mean_fit_time": 3.328054666519165
+      },
+      {
+        "param_clf__n_estimators": 200,
+        "max_depth_lbl": "None",
+        "max_features_lbl": "0.3",
+        "mean_train_score": 1.0,
+        "mean_test_score": 0.7750016071304084,
+        "std_test_score": 0.014865480841239365,
+        "mean_fit_time": 2.534164619445801
+      },
+      {
+        "param_clf__n_estimators": 200,
+        "max_depth_lbl": "15",
+        "max_features_lbl": "0.3",
+        "mean_train_score": 0.9802634456479759,
+        "mean_test_score": 0.7745410264488986,
+        "std_test_score": 0.014643863115389868,
+        "mean_fit_time": 2.339568853378296
+      },
+      {
+        "param_clf__n_estimators": 100,
+        "max_depth_lbl": "15",
+        "max_features_lbl": "0.3",
+        "mean_train_score": 0.9796953670919379,
+        "mean_test_score": 0.7744631783839434,
+        "std_test_score": 0.018152218688038894,
+        "mean_fit_time": 1.1966521739959717
+      }
+    ]
+  }
+}
